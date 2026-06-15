@@ -28,7 +28,7 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
     <!-- Spring Modulith / архитектура. 2.0.x — линейка для Spring Boot 4.x (ADR-010). -->
-    <spring-modulith.version>2.0.6</spring-modulith.version>
+    <spring-modulith.version>2.1.0</spring-modulith.version>
     <flyway.maven.version>12.6.2</flyway.maven.version>
 
     <!-- Тулинг -->

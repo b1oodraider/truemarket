@@ -32,8 +32,8 @@
     <flyway.maven.version>12.6.2</flyway.maven.version>
 
     <!-- Тулинг -->
-    <spotless.version>3.5.1</spotless.version>
-    <jacoco.version>0.8.14</jacoco.version>
+    <spotless.version>3.8.0</spotless.version>
+    <jacoco.version>0.8.15</jacoco.version>
     <owasp-dc.version>12.2.2</owasp-dc.version>
 
     <!-- Библиотеки -->
